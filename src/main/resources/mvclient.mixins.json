@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "box.client.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["MouseMixin", "SwingMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
